@@ -1,0 +1,11 @@
+-------------------------------------------------------------------------------
+Test set: MainTest
+-------------------------------------------------------------------------------
+Tests run: 8, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 1.389 s <<< FAILURE! - in MainTest
+testFindUniqueWordsMethod  Time elapsed: 0.016 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+expected: <
+
+carroll> but was: <a>
+	at MainTest.testFindUniqueWordsMethod(MainTest.java:149)
+

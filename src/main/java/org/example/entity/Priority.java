@@ -1,4 +1,7 @@
 package org.example.entity;
 
-public enum PRIORITY {
+public enum Priority {
+    HIGH,
+    MED,
+    LOW
 }
